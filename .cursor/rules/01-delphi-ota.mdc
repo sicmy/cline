@@ -1,0 +1,18 @@
+---
+description: RAD Studio OTA safety rules for Delphi plugin code
+globs: apps/delphi/radstudio/**/*.pas,apps/delphi/radstudio/**/*.dpk,apps/delphi/radstudio/**/*.dproj
+alwaysApply: false
+---
+
+When changing RAD Studio/Delphi plugin code:
+
+- keep ToolsAPI access behind host adapters
+- check interfaces/nil results
+- do not let exceptions escape OTA callback boundaries
+- respect IDE UI thread affinity
+- do not block UI thread with LLM/network waits
+- unregister notifiers/actions cleanly during shutdown
+- editor buffer overrides disk for open files
+- never blind-apply stale patches
+- preserve undo/caret/selection when editing
+- version-specific OTA APIs belong in version adapters

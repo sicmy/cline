@@ -1,0 +1,19 @@
+---
+description: Core Cline for Delphi project constitution and workflow
+alwaysApply: true
+---
+
+Read @AGENTS.delphi.md before meaningful Delphi work.
+
+Keep upstream `AGENTS.md` for the Cline monorepo toolchain. Do not overwrite it.
+
+This is Cline for Delphi:
+- a RAD Studio-native plugin
+- Cline runtime/SDK may run as a bundled sidecar
+- user experience must remain inside RAD Studio
+- keep product code under apps/delphi whenever possible
+- open RAD Studio editor buffers are authoritative over disk files
+- no Kai reverse engineering
+- no GExperts source copying
+
+Use installed Superpowers skills for methodology.

@@ -1,0 +1,20 @@
+---
+description: RAD Studio native UI/UX constraints for Cline for Delphi
+globs: apps/delphi/webview/**,apps/delphi/radstudio/**/UI/**
+alwaysApply: false
+---
+
+Use the installed UI/UX Pro Max skill for substantial UI/UX work.
+
+This is a native desktop IDE dock tool window, not a SaaS dashboard.
+
+Optimize for:
+- narrow docking widths
+- keyboard-first workflows
+- high information density
+- RAD Studio dark/light theme integration
+- minimal decorative animation
+- clear approval/diff/build states
+- runtime disconnected/reconnect states
+
+Kai may be used only as a publicly documented interaction reference. Create original UI and branding.

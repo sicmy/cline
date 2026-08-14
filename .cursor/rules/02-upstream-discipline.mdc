@@ -1,0 +1,17 @@
+---
+description: Rules for modifying upstream Cline code in this maintained fork
+globs: sdk/**,apps/vscode/**
+alwaysApply: false
+---
+
+This repository tracks cline/cline upstream.
+
+Before modifying upstream-owned code:
+1. prove apps/delphi cannot solve the requirement through a public/current SDK interface
+2. prefer a generic extension point over Delphi-specific conditionals
+3. keep the patch minimal and independently testable
+4. document why the patch exists
+5. consider whether it should be contributed upstream
+6. update upstream sync notes
+
+Do not couple Delphi to obsolete legacy internals if current SDK-backed runtime APIs exist.
